@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://www.pabloramirezmeneses.com/:path*",
+      "permanent": true,
+      "has": [{ "type": "host", "value": "pabloramirezmeneses.com" }]
+    }
+  ]
+}
